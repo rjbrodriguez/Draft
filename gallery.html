@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="gallery-hero">
+    <a href="index.html" class="back-link">← Back</a>
+    <h1>Travel Memories</h1>
+    <p>Her journeys and adventures remembered</p>
+    </header>
+
+
+  <main class="gallery masonry">
+    <!-- Beijing -->
+    <div class="album" data-album="beijing">
+      <img src="Travels/Beijing/b1.jpg" alt="Japan">
+      <span class="album-title">Beijing</span>
+    </div>
+
+    <!-- Seoul -->
+    <div class="album" data-album="seoul">
+      <img src="Travels/Seoul/s1.jpg" alt="Seoul">
+      <span class="album-title">Seoul</span>
+    </div>
+
+    <!-- New Jersey -->
+    <div class="album" data-album="nj">
+      <img src="Travels/New Jersey/nj1.jpg" alt="New Jersey">
+      <span class="album-title">New Jersey</span>
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <span class="next">&#10095;</span>
+    <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
